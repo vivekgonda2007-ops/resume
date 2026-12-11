@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio website featuring Resume and Bio-data built with HTML5, CSS3, jQuery, and JavaScript." />
+  <title>Home | Vivek Gonda — Resume &amp; Bio-Data</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">VG</span>
+        <span>Vivek Gonda</span>
+      </a>
+
+      <div class="nav-wrapper">
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          Menu
+        </button>
+        <nav id="primary-nav" class="site-nav" aria-label="Primary Navigation">
+          <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="biodata.html">Bio-Data</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme">
+          Dark Mode
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span id="dynamic-greeting" class="greeting-pill">Welcome — Interactive Web Portfolio</span>
+        <h1>Computer Science Student &amp; Aspiring Software Developer</h1>
+        <p>
+          Welcome to my multi-page personal website created for Programming Assignment-1.
+          Explore my academic qualifications, technical skills, project experience, and
+          complete personal bio-data using the navigation above.
+        </p>
+        <div class="btn-group">
+          <a href="resume.html" class="btn btn-primary">View Resume</a>
+          <a href="biodata.html" class="btn btn-outline">View Bio-Data</a>
+          <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+
+      <aside class="profile-panel" aria-label="Profile Summary">
+        <div class="avatar-circle" aria-hidden="true">VG</div>
+        <h3>Vivek Gonda</h3>
+        <p class="subtitle">B.E. / B.Tech — Computer Science</p>
+        <ul class="profile-meta">
+          <li><strong>Location:</strong> Bengaluru, India</li>
+          <li><strong>Email:</strong> vivek.gonda@example.com</li>
+          <li><strong>Status:</strong> Open to Internships</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section aria-labelledby="highlights-heading">
+      <h2 id="highlights-heading">Quick Highlights</h2>
+      <div class="grid-3">
+        <article class="stat-card">
+          <div class="stat-label">Academic Focus</div>
+          <div class="stat-value">8.8 CGPA</div>
+          <p class="subtitle">Web Technologies, Data Structures, DBMS, and Cloud Computing.</p>
+        </article>
+        <article class="stat-card">
+          <div class="stat-label">Core Stack</div>
+          <div class="stat-value">HTML5 / CSS / JS</div>
+          <p class="subtitle">Responsive layouts, jQuery DOM interaction, Python, and SQL.</p>
+        </article>
+        <article class="stat-card">
+          <div class="stat-label">Projects Built</div>
+          <div class="stat-value">4+ Projects</div>
+          <p class="subtitle">Full-stack academic apps, responsive websites, and utility scripts.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="grid-2" style="margin-top: 1.5rem;" aria-label="Website Sections">
+      <article class="card">
+        <h2>Curriculum Vitae / Resume</h2>
+        <p>
+          View structured academic records, filterable technical skills, expandable project
+          descriptions, certifications, and a print-ready layout for saving as PDF.
+        </p>
+        <a href="resume.html" class="btn btn-outline btn-sm">Open Resume Page &rarr;</a>
+      </article>
+
+      <article class="card">
+        <h2>Personal Bio-Data</h2>
+        <p>
+          Browse complete personal particulars, family background, languages known, permanent
+          address, live table search, and formal declaration section.
+        </p>
+        <a href="biodata.html" class="btn btn-outline btn-sm">Open Bio-Data Page &rarr;</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="current-year">2026</span> Vivek Gonda. Built with HTML5, CSS3, jQuery &amp; JavaScript.</span>
+      <span><a href="resume.html">Resume</a> &middot; <a href="biodata.html">Bio-Data</a> &middot; <a href="contact.html">Contact</a></span>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

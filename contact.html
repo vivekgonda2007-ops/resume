@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Vivek Gonda via interactive validated HTML5 form." />
+  <title>Contact | Vivek Gonda</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">VG</span>
+        <span>Vivek Gonda</span>
+      </a>
+
+      <div class="nav-wrapper">
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          Menu
+        </button>
+        <nav id="primary-nav" class="site-nav" aria-label="Primary Navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="biodata.html">Bio-Data</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </nav>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme">
+          Dark Mode
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <div>
+        <h1>Contact Me</h1>
+        <p class="subtitle">Send an inquiry using the validated HTML5 &amp; jQuery form below.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <section class="card" aria-labelledby="form-heading">
+        <h2 id="form-heading">Send a Message</h2>
+        <form id="contact-form" novalidate>
+          <fieldset>
+            <legend>Visitor Details</legend>
+            <div class="form-group">
+              <label for="sender-name">Full Name *</label>
+              <input id="sender-name" class="form-control" type="text" name="name" placeholder="Enter your full name" required />
+              <span id="error-name" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-email">Email Address *</label>
+              <input id="sender-email" class="form-control" type="email" name="email" placeholder="you@example.com" required />
+              <span id="error-email" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-subject">Inquiry Type *</label>
+              <select id="sender-subject" class="form-control" name="subject" required>
+                <option value="">-- Select an option --</option>
+                <option value="internship">Internship / Job Opportunity</option>
+                <option value="project">Project Collaboration</option>
+                <option value="academic">Academic / Assignment Review</option>
+              </select>
+              <span id="error-subject" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">Message *</label>
+              <textarea id="sender-message" class="form-control" name="message" rows="4" placeholder="Write your message..." required></textarea>
+              <span id="error-message" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </fieldset>
+        </form>
+        <div id="form-success" class="alert-success" role="status"></div>
+      </section>
+
+      <aside class="card" aria-labelledby="direct-contact-heading">
+        <h2 id="direct-contact-heading">Direct Details</h2>
+        <dl class="bio-list">
+          <dt>Email</dt>
+          <dd><a href="mailto:vivek.gonda@example.com">vivek.gonda@example.com</a></dd>
+
+          <dt>Phone</dt>
+          <dd>+91 98765 43210</dd>
+
+          <dt>Location</dt>
+          <dd>Bengaluru, Karnataka, India</dd>
+
+          <dt>Availability</dt>
+          <dd>Monday &ndash; Friday, 9:00 AM &ndash; 6:00 PM IST</dd>
+        </dl>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="current-year">2026</span> Vivek Gonda. All rights reserved.</span>
+      <span><a href="index.html">Home</a> &middot; <a href="resume.html">Resume</a> &middot; <a href="biodata.html">Bio-Data</a></span>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal Bio-Data of Vivek Gonda — Personal particulars, family details, contact information, and declaration." />
+  <title>Bio-Data | Vivek Gonda</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">VG</span>
+        <span>Vivek Gonda</span>
+      </a>
+
+      <div class="nav-wrapper">
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          Menu
+        </button>
+        <nav id="primary-nav" class="site-nav" aria-label="Primary Navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="biodata.html" class="active">Bio-Data</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme">
+          Dark Mode
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <div>
+        <h1>Personal Bio-Data</h1>
+        <p class="subtitle">Structured personal, family, educational, and contact particulars.</p>
+      </div>
+      <div class="btn-group no-print">
+        <button type="button" class="btn btn-primary btn-sm print-page-btn">Print Bio-Data</button>
+        <a href="resume.html" class="btn btn-outline btn-sm">View Resume</a>
+      </div>
+    </div>
+
+    <div class="toolbar no-print">
+      <input
+        id="bio-search"
+        class="search-input"
+        type="search"
+        placeholder="Filter bio-data fields (e.g. Father, Languages, Address)..."
+        aria-label="Filter bio-data fields"
+      />
+      <div class="btn-group">
+        <button id="expand-all-bio" type="button" class="btn btn-outline btn-sm">Expand All</button>
+        <button id="collapse-all-bio" type="button" class="btn btn-outline btn-sm">Collapse All</button>
+      </div>
+    </div>
+
+    <section class="card" aria-labelledby="personal-heading">
+      <button type="button" class="accordion-header" id="personal-heading">
+        <span>1. Personal Particulars</span>
+        <span class="accordion-indicator" aria-hidden="true">&minus;</span>
+      </button>
+      <div class="accordion-body table-responsive">
+        <table class="data-table bio-table bio-searchable">
+          <tbody>
+            <tr>
+              <th scope="row">Full Name</th>
+              <td>Vivek Gonda</td>
+            </tr>
+            <tr>
+              <th scope="row">Date of Birth</th>
+              <td><time datetime="2005-05-14">14 May 2005</time></td>
+            </tr>
+            <tr>
+              <th scope="row">Gender</th>
+              <td>Male</td>
+            </tr>
+            <tr>
+              <th scope="row">Nationality</th>
+              <td>Indian</td>
+            </tr>
+            <tr>
+              <th scope="row">Marital Status</th>
+              <td>Unmarried</td>
+            </tr>
+            <tr>
+              <th scope="row">Blood Group</th>
+              <td>O+</td>
+            </tr>
+            <tr>
+              <th scope="row">Languages Known</th>
+              <td>English, Hindi, Kannada</td>
+            </tr>
+            <tr>
+              <th scope="row">Hobbies &amp; Interests</th>
+              <td>Web Design, Open-Source Reading, Chess, Badminton</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="family-heading">
+      <button type="button" class="accordion-header" id="family-heading">
+        <span>2. Family Details</span>
+        <span class="accordion-indicator" aria-hidden="true">&minus;</span>
+      </button>
+      <div class="accordion-body table-responsive">
+        <table class="data-table bio-table bio-searchable">
+          <tbody>
+            <tr>
+              <th scope="row">Father's Name</th>
+              <td>Mr. Rajesh Gonda</td>
+            </tr>
+            <tr>
+              <th scope="row">Father's Occupation</th>
+              <td>Senior Engineer / Business</td>
+            </tr>
+            <tr>
+              <th scope="row">Mother's Name</th>
+              <td>Mrs. Sunita Gonda</td>
+            </tr>
+            <tr>
+              <th scope="row">Mother's Occupation</th>
+              <td>Homemaker / Educator</td>
+            </tr>
+            <tr>
+              <th scope="row">Siblings</th>
+              <td>1 Younger Sister (Student)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="contact-details-heading">
+      <button type="button" class="accordion-header" id="contact-details-heading">
+        <span>3. Communication &amp; Address</span>
+        <span class="accordion-indicator" aria-hidden="true">&minus;</span>
+      </button>
+      <div class="accordion-body">
+        <dl class="bio-list">
+          <dt>Email Address</dt>
+          <dd><a href="mailto:vivek.gonda@example.com">vivek.gonda@example.com</a></dd>
+
+          <dt>Mobile Number</dt>
+          <dd>+91 98765 43210</dd>
+
+          <dt>Current Address</dt>
+          <dd>42, 3rd Cross, Indiranagar, Bengaluru, Karnataka &ndash; 560038</dd>
+
+          <dt>Permanent Address</dt>
+          <dd>42, 3rd Cross, Indiranagar, Bengaluru, Karnataka &ndash; 560038</dd>
+
+          <dt>GitHub / LinkedIn</dt>
+          <dd>github.com/vivekgonda &middot; linkedin.com/in/vivekgonda</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="declaration-heading">
+      <h2 id="declaration-heading">4. Declaration</h2>
+      <p>
+        I hereby declare that all the information and particulars furnished above are true,
+        complete, and correct to the best of my knowledge and belief.
+      </p>
+      <div class="signature-box">
+        <div>
+          <p><strong>Place:</strong> Bengaluru</p>
+          <p><strong>Date:</strong> <time datetime="2026-12-09">09 December 2026</time></p>
+        </div>
+        <div style="text-align: right;">
+          <p><strong>Signature</strong></p>
+          <p><em>Vivek Gonda</em></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="current-year">2026</span> Vivek Gonda. All rights reserved.</span>
+      <span><a href="index.html">Home</a> &middot; <a href="resume.html">Resume</a> &middot; <a href="contact.html">Contact</a></span>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
